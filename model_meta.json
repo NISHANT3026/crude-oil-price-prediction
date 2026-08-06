@@ -1,0 +1,12 @@
+{
+  "mae": 2.7092,
+  "rmse": 3.6824,
+  "r2": 0.9234,
+  "mape": 3.9536,
+  "accuracy": 96.0,
+  "train_size": 867,
+  "test_size": 217,
+  "features": 40,
+  "model_type": "GradientBoostingRegressor",
+  "trained_at": "2026-05-01T13:04:07.217582"
+}
