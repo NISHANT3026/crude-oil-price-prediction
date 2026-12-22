@@ -1,5 +1,7 @@
 # ⬡ PETROL AI — Oil Price Intelligence Platform
 
+[Open the browser demo](https://nishant3026.github.io/crude-oil-price-prediction/) · The demo runs in your browser. Server features require the local setup below.
+
 A full-stack ML + NLP web application for WTI & Brent crude oil price prediction.
 
 ## 🚀 Quick Start (VS Code)
